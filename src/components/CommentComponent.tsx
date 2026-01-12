@@ -26,7 +26,7 @@ export const CommentComponent: React.FC<Props> = ({ comment }) => {
       </View>
       <View style={styles.icon}>
         <IconButton
-          icon="comment-text-outline"
+          icon="message-text-fast"
           size={30}
           onPress={() =>
             navigation.dispatch(

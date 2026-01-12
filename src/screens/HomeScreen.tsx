@@ -37,7 +37,7 @@ export const HomeScreen = () => {
   const [showModalComment, setShowModalComment] = useState<boolean>(false);
 
   useEffect(() => {
-    const unsubscribe = auth.onAuthStateChanged((currentUser) => {
+    const unsubscribe = auth.onAuthStateChanged((currentUser: { displayName: any; photoURL: any; }) => {
       if (currentUser) {
         setUserAuth(currentUser);
         setUser({

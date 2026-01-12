@@ -77,10 +77,10 @@ export const DetailScreen: React.FC = () => {
 
       {auth.currentUser?.email === formEdit.email && (
         <>
-          <Button mode="contained" icon="comment-edit" onPress={handleUpdateComment}>
+          <Button mode="contained" icon="message-draw" onPress={handleUpdateComment}>
             Actualizar
           </Button>
-          <Button mode="contained" icon="comment-remove" onPress={handleDeleteComment}>
+          <Button mode="contained" icon="message-bulleted-off" onPress={handleDeleteComment}>
             Eliminar
           </Button>
         </>
